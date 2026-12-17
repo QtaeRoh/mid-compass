@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<!-- aio-track:start (올인원 자료 페이지 추적 v1 2026-12-08: GA4 G-D3Z0P8VQ6G + 메타 픽셀 + 홈페이지·라이브클래스·예약 링크 꼬리표) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-D3Z0P8VQ6G"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+(function(){
+var PIXEL=true;
+var h=location.hostname,seg=location.pathname.split('/').filter(Boolean);
+var SITE=/allinoneedu\.net$/.test(h)?h.split('.')[0]:(/github\.io$/.test(h)&&seg.length?seg[0]:h.split('.')[0]);
+SITE=(SITE||'site').toLowerCase().replace(/[^a-z0-9]+/g,'_');
+var TEACH=/^(areum|decision|goeun|hyuncheol|jasmine|kyunghee|pentakill|saerom|seokhoon|sujung|yongsik|yunju)$/.test(SITE);
+var pp=seg.slice(/github\.io$/.test(h)?1:0).join('_').replace(/\.html?$/,'');
+var PAGE=(pp||'home').toLowerCase().replace(/[^a-z0-9]+/g,'_').slice(0,40);
+var q=new URLSearchParams(location.search),IN='direct';
+try{if(q.get('utm_source')){sessionStorage.setItem('aio_in',q.get('utm_source'));}IN=sessionStorage.getItem('aio_in')||'';}catch(e){IN=q.get('utm_source')||'';}
+if(!IN){try{var rh=document.referrer?new URL(document.referrer).hostname:'';IN=!rh?'direct':(/allinoneedu\.net$/.test(rh)?'internal':'ref_'+rh.replace(/^www\./,'').split('.')[0]);}catch(e){IN='direct';}}
+IN=IN.toLowerCase().replace(/[^a-z0-9]+/g,'_').slice(0,30);
+gtag('js',new Date());gtag('config','G-D3Z0P8VQ6G',{site:SITE,page_key:PAGE});
+if(PIXEL){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2283027713094000');fbq('track','PageView');}
+function camp(u){var x=u.hostname+u.pathname;
+if(/jungsi/.test(x))return 'jungsi3_2027';if(/focus40|care|managed/.test(x))return 'care_2027';if(/decision/.test(x))return 'decision_2027';
+if(/consult/.test(x))return 'consult';if(/whattime/.test(x))return 'consult';if(/liveklass/.test(x))return 'ebook_free';return 'lead_'+SITE;}
+function target(u){var x=u.hostname;return /^(www\.)?allinoneedu\.net$/.test(x)||/liveklass\.com$/.test(x)||/whattime\.co\.kr$/.test(x);}
+function deco(a){try{var u=new URL(a.getAttribute('href'),location.href);if(!/^https?:$/.test(u.protocol)||!target(u))return;
+if(!u.searchParams.get('utm_source')){u.searchParams.set('utm_source',SITE);u.searchParams.set('utm_medium',TEACH?'teacher_page':'lead_page');u.searchParams.set('utm_campaign',camp(u));}
+if(!u.searchParams.get('utm_content'))u.searchParams.set('utm_content',PAGE+'__'+IN);a.href=u.toString();}catch(e){}}
+function all(){var L=document.querySelectorAll('a[href]');for(var i=0;i<L.length;i++)deco(L[i]);}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',all);else all();
+document.addEventListener('click',function(ev){var a=ev.target&&ev.target.closest?ev.target.closest('a[href]'):null;if(!a)return;deco(a);
+try{var u=new URL(a.href,location.href),x=u.hostname+u.pathname,t='other';
+if(/\.pdf$/i.test(u.pathname)||a.hasAttribute('download'))t='pdf';else if(/kakao/.test(u.hostname))t='kakao';
+else if(/whattime|consult/.test(x))t='consult';else if(/jungsi|focus40|care|decision|payment/.test(x)&&/^(www\.)?allinoneedu\.net$/.test(u.hostname))t='program';
+else if(/liveklass/.test(u.hostname))t='liveklass';else if(/^(www\.)?allinoneedu\.net$/.test(u.hostname))t='homepage';else if(/allinoneedu\.net$/.test(u.hostname))t='other_page';
+if(t==='other'&&u.hostname===location.hostname)return;
+gtag('event','cta_click',{cta_type:t,site:SITE,page_key:PAGE,link_domain:u.hostname,link_url:u.origin+u.pathname,link_text:(a.innerText||'').trim().slice(0,60),in_source:IN});
+if(PIXEL&&window.fbq){if(t==='pdf')fbq('track','Lead',{content_name:SITE+'_'+PAGE});else if(t==='kakao')fbq('trackCustom','KakaoChannelAdd',{site:SITE});else if(t==='consult'||t==='program')fbq('trackCustom','ConsultationCTA',{site:SITE,cta:t});}}catch(e){}},true);
+})();
+</script>
+<!-- aio-track:end -->
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>이번 주 한 장 · 12월 22일~28일 | 올인원에듀</title>
+<meta property="og:title" content="이번 주 한 장 · 12월 22일~28일">
+<meta property="og:description" content="우리 아이 학년에 이번 주 꼭 할 일만 한 장으로">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{--ink:#071D2B;--blue:#2B5A91;--blue2:#4D86C6;--paper:#F7F8F6;--muted:#4F6372;--line:rgba(7,29,43,.13);--tint:#EAF2FB;--r:8px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Pretendard,-apple-system,"Malgun Gothic",sans-serif;font-size:17px;line-height:1.7;letter-spacing:-.01em;-webkit-font-smoothing:antialiased}
+.wrap{max-width:640px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--line);background:#fff}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+header img{height:26px;display:block}
+header span{font-size:14px;color:var(--muted)}
+.hero{padding:32px 0 8px}
+.label{font-size:14px;font-weight:600;color:var(--blue);margin:0 0 6px}
+h1{font-size:30px;line-height:1.3;letter-spacing:-.02em;margin:0 0 8px;font-weight:800}
+.lead{color:var(--muted);font-size:16px;margin:0}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:20px 0 4px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;min-height:44px;padding:0 16px;border:1px solid var(--line);background:#fff;border-radius:999px;font:inherit;font-size:15px;font-weight:600;color:var(--ink);cursor:pointer}
+.tab[aria-selected="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.who{font-size:15px;color:var(--muted);margin:16px 0 0}
+.dday{margin:16px 0 8px;padding:20px;background:#fff;border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:var(--r)}
+.dday .k{font-size:14px;color:var(--muted)}
+.dday .v{font-size:40px;font-weight:800;line-height:1.2;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.dday .w{font-size:18px;font-weight:700}
+.dday .s{font-size:15px;color:var(--muted);margin-top:6px}
+h2{font-size:20px;margin:32px 0 8px;letter-spacing:-.02em}
+.todo{border-top:1px solid var(--ink)}
+.todo label{display:grid;grid-template-columns:28px 1fr;gap:12px;padding:16px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.todo input{width:24px;height:24px;margin:2px 0 0;accent-color:var(--blue)}
+.todo b{display:block;font-size:17px}
+.todo span{font-size:15px;color:var(--muted)}
+.todo label.done b{text-decoration:line-through;color:var(--muted)}
+.dates{border-top:1px solid var(--ink)}
+.dates div{display:grid;grid-template-columns:132px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:16px}
+.dates b{font-weight:600;font-variant-numeric:tabular-nums}
+a.card{display:block;text-decoration:none;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:18px 20px;min-height:44px}
+a.card small{display:block;font-size:14px;color:var(--muted)}
+a.card b{font-size:18px}
+a.card em{font-style:normal;color:var(--blue);font-weight:600;font-size:15px}
+.help{margin-top:12px;background:var(--tint);border-color:transparent}
+.ask{margin:32px 0 0;padding:20px;border:1px solid var(--line);border-radius:var(--r);background:#fff}
+.ask p{margin:0 0 12px;font-size:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;border-radius:var(--r);background:var(--ink);color:#fff;text-decoration:none;font-weight:600;font-size:16px;border:0;cursor:pointer;font-family:inherit}
+.fb{margin:32px 0 0;text-align:left}
+.fb p{margin:0 0 10px;font-size:16px;font-weight:600}
+.fb .row{display:flex;gap:8px;flex-wrap:wrap}
+.fb button{min-height:44px;padding:0 16px;border:1px solid var(--line);background:#fff;border-radius:var(--r);font:inherit;font-size:15px;cursor:pointer;color:var(--ink)}
+.fb button.on{border-color:var(--blue);color:var(--blue);font-weight:600}
+.fb .thx{font-size:15px;color:var(--muted);margin-top:8px;min-height:24px}
+footer{margin:48px 0 0;padding:24px 0 48px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+footer p{margin:0 0 6px}
+.wm{position:fixed;right:16px;bottom:16px;width:72px;opacity:.05;pointer-events:none}
+</style>
+</head>
+<body>
+<header><div class="wrap"><img src="../../img/logo-main.png" alt="올인원에듀"><span>이번 주 한 장</span></div></header>
+<main class="wrap">
+ <div class="hero"><p class="label">12월 넷째 주 · 12월 22일~28일</p><h1>이번 주 한 장</h1><p class="lead">우리 아이 학년만 고르면, 이번 주에 꼭 할 일과 다가오는 날짜만 보여 드려요.</p></div>
+ <div class="tabs" role="tablist" id="tabs"></div>
+ <div id="body"></div>
+ <section class="ask"><p>우리 아이 상황에 맞춰 묻고 싶은 게 있으면 카카오 채널 1:1 채팅으로 남겨 주세요.</p><a class="btn" id="ask" href="https://pf.kakao.com/_yrFeG/chat" target="_blank" rel="noopener">카카오 채널로 묻기</a></section>
+ <section class="fb"><p>이번 주 한 장, 도움이 됐나요?</p><div class="row" id="fb"><button type="button" data-v="good">도움 됐어요</button><button type="button" data-v="soso">보통이에요</button><button type="button" data-v="bad">필요 없었어요</button></div><div class="thx" id="thx"></div></section>
+ <footer><p>올인원에듀 · 학년별 「이번 주 한 장」은 매주 화요일에 새로 나와요.</p><p>날짜는 교육부·한국교육과정평가원·한국대학교육협의회·서울시교육청 발표 기준이고, 「예정」이라고 적은 날짜는 지난해 일정으로 짐작한 것이에요. 학교·대학별 세부 일정은 각 기관 안내를 함께 확인해 주세요.</p></footer>
+</main>
+<img class="wm" src="../../img/logo-main.png" alt="">
+<script>
+const W = {"id": "w1", "label": "12월 22일~28일", "title": "12월 넷째 주"};
+const G = [{"k": "g3", "tab": "고3·N수", "who": "고3·N수 (2027학년도 정시)", "dday": {"date": "2027-01-04", "what": "정시 원서 접수 시작", "sub": "2027학년도 정시 원서는 1월 4일~7일 중 대학마다 정한 3일 이상 접수해요."}, "todo": [["수시 추가 합격 연락을 받을 준비", "추가 합격 통보는 12월 24일~29일 18시까지예요(마지막 날 홈페이지 발표는 14시까지). 연락을 받을 보호자 한 명과 대학 홈페이지를 확인할 시간을 정해 두세요. 등록 마감은 12월 30일 22시예요."], ["정시 원서 접수를 미리 준비", "원서 접수 사이트 가입, 공통원서(연락처 2개 이상, 환불 계좌), 사진을 미리 해 두고, 지원할 대학별 마감 일시를 한 표로 적어 두세요. 마감 당일에는 접속이 몰리니 하루 전까지 내는 걸 권해요."], ["가족이 세 가지 질문에 먼저 답해 보기", "① 세 곳 모두 붙으면 어디에 갈까? ② 안정으로 쓴 한 곳만 붙어도 다닐까? ③ 세 곳 모두 떨어지면 재수, 추가모집(N수생은 다니던 대학 복귀) 중 무엇을 할까? 답이 학생과 부모가 다르면 원서 전에 맞춰 두는 게 좋아요."]], "dates": [["12.21~12.23", "수시 최초 합격자 등록"], ["12.24~12.29", "수시 추가 합격 통보(18시까지)"], ["12.30 22시", "수시 추가 합격 등록 마감"], ["1.4~1.7", "정시 원서 접수(대학별 3일 이상)"], ["2.5까지", "정시 합격자 발표"]], "read": null, "help": ["세 장 조합을 가족끼리 정하기 어렵다면", "올인원 정시 3장 설계 (12월 30일 신청 마감)", "https://allinoneedu.net/jungsi-3plan"]}, {"k": "h3", "tab": "예비고3", "who": "예비고3 · 지금 고2 (2028학년도 대입)", "dday": {"date": "2027-11-18", "what": "2028학년도 수능", "sub": "9월 모의평가가 없고, 8월 말 모의평가 성적을 받은 뒤 수시 원서(9월 20일~23일 중 3일 이상)를 써요."}, "todo": [["수시와 정시, 어느 쪽에 무게를 둘지 이야기 시작하기", "내신 등급과 모의고사 성적을 나란히 놓고 봐요. 겨울에 방향을 잡아 두면 3월부터 시간을 덜 잃어요."], ["2년 동안의 학생부를 학생과 한 장으로 정리", "과목별로 수행평가와 탐구 주제를 학생이 기억하는 대로 한 줄씩 적어요. 파일을 어디에 보낼 필요는 없어요."], ["고3 1년 달력에서 3월 전에 할 일 세 가지 고르기", "8월 말 모의평가와 9월 원서가 바로 붙어 있는 해라서, 미리 정해 둘 것이 많아요."]], "dates": [["2027년 3월", "2028학년도 수능 시행기본계획 발표 예정"], ["2027년 8월 말", "하반기 모의평가(날짜는 3월 발표, 성적은 2주 뒤)"], ["2027.9.20~9.23 중 3일 이상", "수시 원서 접수"], ["11.18(목)", "2028학년도 수능"], ["12.10(금)", "수능 성적 통지"]], "read": ["수시냐 정시냐, 겨울에 정하는 법", "https://compass.allinoneedu.net/h3/02/"], "help": null}, {"k": "h2", "tab": "예비고2", "who": "예비고2 · 지금 고1 (2029학년도 대입)", "dday": {"date": "2027-03-02", "what": "2학년 새 학기 시작(대부분 3월 2일)", "sub": "개학일은 학교 학사일정으로 확인해 주세요. 겨울방학은 2학년을 차분히 준비할 수 있는 가장 긴 시간이에요."}, "todo": [["1학년 생기부를 학생과 돌아보기", "기억이 남아 있을 때 과목별 수행평가 주제와 활동을 한 줄씩 적어 두세요. 2학년 탐구 주제를 고를 때 가장 쓸모 있는 재료예요."], ["2학년 과목표에서 수능과 이어지는 과목 표시하기", "학교에서 받은 2학년 과목표를 펴 놓고, 내신과 수능을 같이 준비할 과목이 무엇인지 확인해요."], ["겨울방학 주간표를 학생과 같이 정하기", "부모가 짜 주는 계획보다 학생이 직접 정한 계획이 오래가요. 일주일에 한 번 같이 점검할 요일만 정해 두세요."]], "dates": [["2027년 4월 말 예정", "2029학년도 대입전형 시행계획 발표(지난해 4월 30일 발표 기준)"], ["2028.11.16(목)", "2029학년도 수능"]], "read": ["고1 생기부 돌아보기, 고2 방향 다시 잡기", "https://compass.allinoneedu.net/h2/01/"], "help": null}, {"k": "h1", "tab": "예비고1", "who": "예비고1 · 지금 중3", "dday": {"date": "2027-01-28", "what": "서울 일반고 배정학교 발표", "sub": "서울 기준이에요. 다른 시·도는 교육청 일정을 확인해 주세요."}, "todo": [["고입 발표 일정 확인하기", "서울은 외고·국제고·자사고 합격 발표가 12월 24일, 하나고가 12월 30일, 일반고 배정 대상자 발표가 1월 6일이에요. 외고·국제고·자사고에 합격하면 일반고 지원 자격은 자동으로 없어져요(서울 기준)."], ["중학교 성적에서 약했던 과목과 단원 표시하기", "성취도가 낮았던 과목은 선행보다 중학 과정을 먼저 채우는 게 좋아요. 올해 3월 고1 학력평가도 모든 과목이 중학 과정에서 나왔어요."], ["겨울방학 8주 계획 중 첫 주 정하기", "진도를 많이 나가는 것보다 고1 3월을 편하게 시작할 바탕을 만드는 게 목표예요."]], "dates": [["12.24", "서울 외고·국제고·자사고 합격 발표"], ["12.30", "서울 하나고 합격 발표"], ["1.6", "서울 일반고 배정 대상자 발표"], ["1.11~1.12", "서울 외고·국제고·자사고 추가모집(일반고 배정 대상자는 지원 못 해요)"], ["1.28", "서울 일반고 배정학교 발표"]], "read": ["예비고1 겨울방학 8주 플랜", "https://compass.allinoneedu.net/h1/01/"], "help": null}, {"k": "m", "tab": "중1·중2", "who": "중1·중2 · 새 학년 준비", "dday": {"date": "2027-03-02", "what": "새 학년 시작(대부분 3월 2일)", "sub": "개학일은 학교 학사일정으로 확인해 주세요."}, "todo": [["이번 학년 성적표와 수행평가 결과에서 놓친 이유 한 가지 찾기", "점수보다 「왜 놓쳤는지」(준비 기간, 수행 마감, 서술형)를 하나만 찾아도 다음 학년 계획이 달라져요."], ["다음 학년 계획을 학생과 한 장으로", "학기별 시험과 수행평가 달력은 3월 학교 안내(가정통신문·홈페이지)와 4월 말 학교알리미 평가계획이 나오면 채워요. 지금은 큰 목표 하나만 정해요."], ["(중 2) 고교 유형 자가진단 해 보기", "특목·자사고와 일반고 중 어디가 맞는지 15문항으로 미리 짚어 봐요. 결론보다 아이와 대화하는 재료로 쓰세요. 중 1은 내년 겨울에 해 보면 돼요."]], "dates": [["2027년 3월 말 예정", "2028학년도 고입 기본계획(지금 중 2 대상, 서울은 지난해 3월 31일 공고 기준)"], ["2027년 4월 말", "학교알리미 1학기 평가계획 공개"]], "read": ["우리 아이, 특목·자사고일까 일반고일까", "https://compass.allinoneedu.net/03/"], "help": null}];
+const ev = (n, p) => { try { if (typeof gtag === 'function') gtag('event', n, Object.assign({week: W.id}, p)); } catch (e) {} };
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const st = { get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} } };
+function kstToday() { const n = new Date(Date.now() + 9 * 3600e3); return Date.UTC(n.getUTCFullYear(), n.getUTCMonth(), n.getUTCDate()); }
+function dday(s) { const [y, m, d] = s.split('-').map(Number); const n = Math.round((Date.UTC(y, m - 1, d) - kstToday()) / 864e5); return n > 0 ? 'D-' + n : n === 0 ? 'D-day' : '지남'; }
+const q = new URLSearchParams(location.search);
+let cur = q.get('g') || st.get('aio_week_grade') || 'h3';
+if (!G.some(g => g.k === cur)) cur = 'h3';
+const tabs = document.getElementById('tabs');
+G.forEach(g => { const b = document.createElement('button'); b.className = 'tab'; b.type = 'button'; b.setAttribute('role', 'tab'); b.textContent = g.tab; b.onclick = () => show(g.k, true); tabs.appendChild(b); });
+function show(k, user) {
+  cur = k; st.set('aio_week_grade', k);
+  const g = G.find(x => x.k === k);
+  [...tabs.children].forEach((t, i) => t.setAttribute('aria-selected', G[i].k === k));
+  const done = JSON.parse(st.get('aio_week_' + W.id + '_' + k) || '[]');
+  let h = `<p class="who">${esc(g.who)}</p>
+  <div class="dday"><div class="k">다음 큰 날까지</div><div class="v">${dday(g.dday.date)}</div><div class="w">${esc(g.dday.what)}</div><div class="s">${esc(g.dday.sub)}</div></div>
+  <h2>이번 주 꼭 할 일</h2><div class="todo">` + g.todo.map((t, i) => `<label class="${done.includes(i) ? 'done' : ''}"><input type="checkbox" data-i="${i}" ${done.includes(i) ? 'checked' : ''}><div><b>${esc(t[0])}</b><span>${esc(t[1])}</span></div></label>`).join('') + `</div>
+  <h2>다가오는 날짜</h2><div class="dates">` + g.dates.map(d => `<div><b>${esc(d[0])}</b><span>${esc(d[1])}</span></div>`).join('') + '</div>';
+  if (g.read) h += `<h2>이번 주 읽을 것</h2><a class="card" id="read" href="${g.read[1]}?utm_source=week&utm_medium=week_page&utm_campaign=${W.id}_${k}"><small>올인원 입시 나침반 · 무료</small><b>${esc(g.read[0])}</b><br><em>읽으러 가기</em></a>`;
+  if (g.help) h += `<a class="card help" id="help" href="${g.help[2]}"><small>${esc(g.help[0])}</small><b>${esc(g.help[1])}</b><br><em>자세히 보기</em></a>`;
+  document.getElementById('body').innerHTML = h;
+  document.querySelectorAll('.todo input').forEach(c => c.onchange = () => {
+    const i = +c.dataset.i, arr = JSON.parse(st.get('aio_week_' + W.id + '_' + k) || '[]').filter(x => x !== i);
+    if (c.checked) arr.push(i); st.set('aio_week_' + W.id + '_' + k, JSON.stringify(arr));
+    c.closest('label').classList.toggle('done', c.checked);
+    if (c.checked) ev('week_todo_check', {grade: k, todo: i + 1});
+  });
+  const r = document.getElementById('read'); if (r) r.addEventListener('click', () => ev('week_read_click', {grade: k}));
+  const hp = document.getElementById('help'); if (hp) hp.addEventListener('click', () => ev('week_help_click', {grade: k}));
+  ev('week_view', {grade: k, how: user ? 'tab' : 'open'});
+}
+show(cur, false);
+document.getElementById('ask').addEventListener('click', () => ev('week_ask_click', {grade: cur}));
+document.querySelectorAll('#fb button').forEach(b => b.onclick = () => {
+  document.querySelectorAll('#fb button').forEach(x => x.classList.toggle('on', x === b));
+  document.getElementById('thx').textContent = '고마워요. 다음 주 한 장에 반영할게요.';
+  ev('week_feedback', {grade: cur, v: b.dataset.v});
+});
+</script>
+</body>
+</html>
